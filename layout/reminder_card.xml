@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="10dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="20dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="14dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Hero Image Header with overlays -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="160dp">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/bg_reminder_sample"
+                app:shapeAppearanceOverlay="@style/RoundedCornerImage" />
+
+            <!-- Scrim for readability -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/image_scrim_overlay" />
+
+            <!-- Priority chip -->
+            <TextView
+                android:id="@+id/priorityChip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔥 High"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:background="@drawable/like_badge_background"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="6dp"
+                android:layout_margin="12dp"
+                android:elevation="6dp"
+                android:letterSpacing="0.02"
+                android:layout_gravity="top|start" />
+
+            <!-- Like/Count badge -->
+            <TextView
+                android:id="@+id/likeBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="❤️ 12"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:background="@drawable/like_badge_background"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="6dp"
+                android:layout_margin="12dp"
+                android:elevation="6dp"
+                android:layout_gravity="top|end" />
+
+            <!-- Title on image -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_gravity="bottom"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/cardTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Feed Buddy - Morning Meal"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="sans-serif-black"
+                    tools:ignore="RtlHardcoded" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="6dp">
+
+                    <TextView
+                        android:id="@+id/categoryChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🍽️ Food"
+                        android:textSize="12sp"
+                        android:textColor="@color/primaryColor"
+                        android:background="@drawable/chip_background"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="6dp" />
+
+                    <TextView
+                        android:id="@+id/timeChip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="⏰ 07:30 AM"
+                        android:textSize="12sp"
+                        android:textColor="@color/primaryColor"
+                        android:background="@drawable/chip_background"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="6dp"
+                        android:layout_marginStart="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- Body content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@android:color/white">
+
+            <TextView
+                android:id="@+id/cardDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Give Buddy his morning meal with vitamins. Remember to refresh the water bowl."
+                android:textSize="14sp"
+                android:textColor="@color/textColorDark"
+                android:lineSpacingExtra="3dp" />
+
+            <!-- Pet info row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="14dp">
+
+                <LinearLayout
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:background="@drawable/pet_avatar_background"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🐕"
+                        android:textSize="20sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="12dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Buddy"
+                        android:textStyle="bold"
+                        android:textSize="15sp"
+                        android:textColor="@color/primaryColor" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Golden Retriever • 3 years"
+                        android:textSize="12sp"
+                        android:textColor="@color/textColorLight" />
+                </LinearLayout>
+
+                <!-- Time remaining badge -->
+                <TextView
+                    android:id="@+id/timeRemaining"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="In 2h"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:textColor="@android:color/white"
+                    android:background="@drawable/time_remaining_badge"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp" />
+            </LinearLayout>
+
+            <!-- Tags row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="#morning"
+                    android:textSize="12sp"
+                    android:textColor="@color/primaryColor"
+                    android:background="@drawable/chip_background"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="#vitamins"
+                    android:textSize="12sp"
+                    android:textColor="@color/primaryColor"
+                    android:background="@drawable/chip_background"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp"
+                    android:layout_marginStart="8dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="#food"
+                    android:textSize="12sp"
+                    android:textColor="@color/primaryColor"
+                    android:background="@drawable/chip_background"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="6dp"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- Actions -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="end"
+                android:layout_marginTop="16dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/snoozeButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Snooze"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:backgroundTint="@color/accentColor"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="20dp"
+                    app:icon="@drawable/ic_snooze"
+                    app:iconTint="@android:color/white"
+                    app:iconSize="18dp"
+                    app:iconGravity="textStart"
+                    android:paddingHorizontal="18dp"
+                    android:layout_marginEnd="8dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/doneButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Done"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:textSize="13sp"
+                    android:backgroundTint="@color/primaryColor"
+                    android:textColor="@android:color/white"
+                    app:cornerRadius="20dp"
+                    app:icon="@drawable/ic_check"
+                    app:iconTint="@android:color/white"
+                    app:iconSize="18dp"
+                    app:iconGravity="textStart"
+                    android:paddingHorizontal="18dp" />
+            </LinearLayout>
+
+            <!-- Progress -->
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/timeProgress"
+                android:layout_width="match_parent"
+                android:layout_height="6dp"
+                android:layout_marginTop="16dp"
+                app:indicatorColor="@color/accentColor"
+                app:trackColor="#E0E0E0"
+                app:trackCornerRadius="3dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
